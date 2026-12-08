@@ -1,4 +1,4 @@
-# 冯文林署名论文的图像与绘图数据疑点（S1）
+# 冯文林署名论文疑似学术不端的图像与绘图数据疑点（S1）
 
 *Image and Plot-Data Concerns in Publications by Wenlin Feng*
 
@@ -10,7 +10,7 @@
 
 ## 内容概述
 
-收录7项疑似图片或绘图数据复用，其中两项涉及跨论文对照。核查以已发表的试管照片、XPS 和 XRD 图谱及动态响应点列为依据，结合图注、样品配方和处理条件判断两处图像所指的实验。S1 表示优先核查材料身份或数据来源的疑点。
+目前已有7项疑似图片或绘图数据复用，其中两项涉及跨论文对照。核查以已发表的试管照片、XPS 和 XRD 图谱及动态响应点列为依据，结合图注、样品配方和处理条件判断两处图像所指的实验。
 
 ## 7项核查记录
 
@@ -80,7 +80,3 @@ Fig. 1 中，10%、20% 和 40% Eu 三线仅经纵向平移，在多个避开主�
 
 - *Photoluminescence properties of (Ba1-xEux)WO4 red synthesized by the coprecipitation/calcination method* · Wenlin Feng（第一作者兼通讯作者）  
   [DOI 10.1016/j.jallcom.2012.01.098](https://doi.org/10.1016/j.jallcom.2012.01.098) · [全文 PDF](materials/07/Article.pdf)
-
-## 核查资料说明
-
-各项的资料目录与报告编号一致。涉及两篇论文时，`a/` 和 `b/` 分别对应报告中的 A、B 论文。论文及补充材料使用此前复核过的脱敏副本。引用具体问题时，可同时注明 DOI、原文图表号及报告页码。
